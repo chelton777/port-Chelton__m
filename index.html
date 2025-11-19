@@ -1,0 +1,163 @@
+<!-- c:\Users\Walk\walk portifolio\CheltonMahoze.Portifolio\public\static-portfolio\index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>UX UI Portfolio</title>
+  <link rel="icon" href="../icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./main.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#hero" class="brand">UX UI Portfolio</a>
+      <nav class="nav" id="nav">
+        <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <button id="themeToggle" class="btn icon" aria-label="Alternar tema">🌓</button>
+        <button id="menuToggle" class="btn icon" aria-label="Abrir menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero__inner">
+        <h1>Designer de Produto • UX/UI</h1>
+        <p>Portfólio com projetos de dashboards, apps e e‑commerce focados em experiências claras e eficientes.</p>
+        <div class="hero__actions">
+          <a href="#projetos" class="btn primary">Ver Projetos</a>
+          <a href="#contato" class="btn">Fale Comigo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section">
+      <div class="container">
+        <h2>Projetos</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="../analytics-dashboard.png" alt="Analytics Dashboard">
+            <div class="card__body">
+              <h3>Analytics Dashboard</h3>
+              <p>Visualização de métricas com arquitetura de informação clara.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="../project-management-dashboard.png" alt="Project Management Dashboard">
+            <div class="card__body">
+              <h3>Gestão de Projetos</h3>
+              <p>Planejamento e acompanhamento com foco em produtividade.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="../fashion-ecommerce-website.png" alt="Fashion eCommerce">
+            <div class="card__body">
+              <h3>E‑commerce de Moda</h3>
+              <p>Navegação intuitiva e conversão otimizada.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="../financial-dashboard.png" alt="Financial Dashboard">
+            <div class="card__body">
+              <h3>Finanças</h3>
+              <p>Painel financeiro com gráficos e insights rápidos.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="../fitness-app-interface.png" alt="Fitness App">
+            <div class="card__body">
+              <h3>App de Fitness</h3>
+              <p>Rotinas e metas com UX orientada a hábitos.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="../telemedicine-healthcare-app.jpg" alt="Telemedicina">
+            <div class="card__body">
+              <h3>Telemedicina</h3>
+              <p>Consulta remota com fluxo simplificado.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="../marketplace-website-interface.jpg" alt="Marketplace">
+            <div class="card__body">
+              <h3>Marketplace</h3>
+              <p>Busca e filtros eficientes para descoberta de produtos.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="../digital-wallet-app-interface.jpg" alt="Carteira Digital">
+            <div class="card__body">
+              <h3>Carteira Digital</h3>
+              <p>Pagamentos e saldo com microinterações claras.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section alt">
+      <div class="container about">
+        <div class="about__image">
+          <img src="../professional-designer-profile-photo.jpg" alt="Perfil profissional">
+        </div>
+        <div class="about__content">
+          <h2>Sobre</h2>
+          <p>Designer focado em criação de produtos digitais com processos centrados no usuário, prototipação rápida e validação contínua.</p>
+          <p>Atuo do discovery ao handoff, integrando pesquisa, arquitetura de informação, UI e design systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="tags">
+          <span class="tag">UX Research</span>
+          <span class="tag">Arquitetura de Informação</span>
+          <span class="tag">Prototipação</span>
+          <span class="tag">Design System</span>
+          <span class="tag">Acessibilidade</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Interações</span>
+          <span class="tag">Storytelling</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section alt">
+      <div class="container">
+        <h2>Contato</h2>
+        <form id="contactForm" class="form">
+          <div class="form__row">
+            <input type="text" name="nome" placeholder="Seu nome" required>
+            <input type="email" name="email" placeholder="Seu e‑mail" required>
+          </div>
+          <textarea name="mensagem" rows="5" placeholder="Mensagem" required></textarea>
+          <button class="btn primary" type="submit">Enviar</button>
+          <p id="formStatus" class="form__status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../placeholder-logo.svg" alt="Logo" class="logo">
+        <span>UX UI Portfolio</span>
+      </div>
+      <div class="footer__right">
+        <a href="#hero" class="link">Topo</a>
+        <span>© 2025</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
